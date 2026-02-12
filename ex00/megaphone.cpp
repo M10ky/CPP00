@@ -6,7 +6,7 @@
 /*   By: miokrako <miokrako@student.42antananari    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/10 08:19:59 by miokrako          #+#    #+#             */
-/*   Updated: 2026/02/10 15:10:34 by miokrako         ###   ########.fr       */
+/*   Updated: 2026/02/12 08:32:14 by miokrako         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,17 +23,19 @@ int main(int argc, char *argv[])
 	{
 		std::cout << "* LOUD AND UNBEARABLE FEEDBACK NOISE *";
 	}
-
-	for (int i = 1; i < argc; i++)
+	else
 	{
-		for (int j = 0; argv[i][j]; j++)
+		for (i = 1; i < argc; i++)
 		{
-			if (argv[i][j] >= 'a' && argv[i][j] <= 'z')
-				std::cout << (char)(argv[i][j] - 32);
-			else
-				std::cout << argv[i][j];
+			for (j = 0; argv[i][j]; j++)
+			{
+				if (argv[i][j] >= 'a' && argv[i][j] <= 'z')
+					std::cout << (char)(argv[i][j] - 32);
+				else
+					std::cout << argv[i][j];
+			}
 		}
 	}
-
+	std::cout << std::endl;
 	return 0;
 }
